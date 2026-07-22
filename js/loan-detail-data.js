@@ -311,7 +311,6 @@ const loanDetailData = {
           true,
 
         options: [
-          "Salaried",
           "Self-Employed Professional",
           "Business Owner",
           "Other"
@@ -1637,7 +1636,6 @@ const loanDetailData = {
           true,
 
         options: [
-          "Salaried",
           "Self-Employed Professional",
           "Business Owner"
         ]

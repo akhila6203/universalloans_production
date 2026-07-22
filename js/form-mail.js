@@ -4,7 +4,7 @@
 ========================================================= */
 
 const UniversalFormMail = (() => {
-  const endpoint = "submit-form.php";
+  const endpoint = "submit-enquiry.php";
 
   /* =========================================================
      HELPERS

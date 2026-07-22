@@ -931,7 +931,7 @@ const UniversalLoanDetailPage = (() => {
 
             <form
   id="loanDetailApplication"
-  action="submit-form.php"
+action="submit-enquiry.php"
   method="POST"
   data-form-type="loan"
   novalidate
